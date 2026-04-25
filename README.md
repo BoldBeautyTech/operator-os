@@ -1,6 +1,8 @@
-# FuturIQ Business Lab
+# Operator OS
 
-FuturIQ Business Lab is a founder operating system for weekly execution, flow libraries, mentor support, asset management, pipeline visibility, live rooms, progress tracking, and settings.
+By FuturIQ Institute. The operating system for AI Operators.
+
+Operator OS is a founder operating system for weekly execution, flow libraries, mentor support, asset management, pipeline visibility, live rooms, progress tracking, and settings.
 
 ## Local Development
 
@@ -34,6 +36,7 @@ Deploy on Vercel. Add the required environment variables in the Vercel project s
 
 ## Stack
 
+- Operator OS
 - Next.js 14 App Router
 - TypeScript
 - Tailwind CSS

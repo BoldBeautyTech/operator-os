@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 
 import { Sidebar } from "@/components/layout/Sidebar";
+import { BRAND } from "@/lib/brand";
 import { cn } from "@/lib/utils";
 import "./globals.css";
 
@@ -12,8 +13,15 @@ const geistSans = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "FuturIQ Business Lab",
-  description: "Founder operating system",
+  title: BRAND.productName,
+  description: `${BRAND.fullName}. ${BRAND.tagline}`,
+  icons: {
+    icon: "/favicon.ico",
+  },
+  openGraph: {
+    title: BRAND.productName,
+    description: `${BRAND.fullName}. ${BRAND.tagline}`,
+  },
 };
 
 export default function RootLayout({

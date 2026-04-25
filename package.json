@@ -1,6 +1,7 @@
 {
-  "name": "futuriq-business-lab",
+  "name": "operator-os",
   "version": "0.1.0",
+  "description": "Operator OS by FuturIQ Institute — the operating system for AI Operators.",
   "private": true,
   "scripts": {
     "dev": "next dev",

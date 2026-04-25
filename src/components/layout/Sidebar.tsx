@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
+import { BRAND } from "@/lib/brand";
 import { cn } from "@/lib/utils";
 
 const navItems = [
@@ -50,11 +51,13 @@ export function Sidebar() {
     <aside className="fixed left-0 top-0 z-40 flex h-screen w-[260px] flex-col border-r border-white/10 bg-[#141417] px-4 py-5">
       <div className="flex items-center gap-3 px-2">
         <div className="flex h-10 w-10 items-center justify-center rounded-md border border-white/10 bg-[#0A0A0B] text-sm font-semibold">
-          FI
+          OS
         </div>
         <div>
-          <p className="text-sm font-semibold text-white">FuturIQ</p>
-          <p className="text-xs text-neutral-400">Business Lab</p>
+          <p className="text-sm font-semibold text-white">
+            {BRAND.productName}
+          </p>
+          <p className="text-xs text-neutral-400">by {BRAND.parentBrand}</p>
         </div>
       </div>
 
